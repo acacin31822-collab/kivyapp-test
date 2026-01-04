@@ -1,0 +1,26 @@
+{
+  "ru": {
+    "catalog": "Каталог",
+    "cart": "Корзина",
+    "chat": "Чат",
+    "user": "Профиль",
+    "language": "Выбор языка",
+    "welcome": "Добро пожаловать в приложение"
+  },
+  "ua": {
+    "catalog": "Каталог",
+    "cart": "Кошик",
+    "chat": "Чат",
+    "user": "Профіль",
+    "language": "Вибір мови",
+    "welcome": "Ласкаво просимо до застосунку"
+  },
+  "en": {
+    "catalog": "Catalog",
+    "cart": "Cart",
+    "chat": "Chat",
+    "user": "Profile",
+    "language": "Language selection",
+    "welcome": "Welcome to the app"
+  }
+}
